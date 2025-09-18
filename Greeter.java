@@ -9,7 +9,7 @@ public class Greeter {
   }
   public String sayHello() {
     ResourceBundle messages = ResourceBundle.getBundle("MessagesBundle", locale);
-    return messages.getString("greeting") + ", " + name.toUpperCase();
+    return messages.getString("greeting") + ", " +"+name+";
   }
   public static void main(String[] args) {
     String language = args[0];
